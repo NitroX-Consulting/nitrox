@@ -94,29 +94,23 @@ $work = {
 
         # --- a real function, end to end ---------------------------------
         #
-        # The same 2x2 grid on axes {1,2} x {10,20} that tests/test_xll_matrix.cpp
-        # builds against the portable backend. One export creates a handle, a
-        # second consumes it, and the corners must come back exactly because they
-        # are grid points. This is the first NitroX calculation ever done in a
-        # cell on this toolchain.
-        $ws.Range('E1').Value2 = 1;  $ws.Range('E2').Value2 = 2      # RowAxis
-        $ws.Range('F1').Value2 = 10; $ws.Range('G1').Value2 = 20     # ColAxis
-        $ws.Range('F2').Value2 = 100; $ws.Range('G2').Value2 = 200   # M
-        $ws.Range('F3').Value2 = 300; $ws.Range('G3').Value2 = 400
-
-        $ws.Range('C1').Formula = '=nxMatrix.Init("myMatrix",E1:E2,"l","l","l",F1:G1,"l","l","l",F2:G3)'
-        $ws.Range('C2').Formula = '=INDEX(nxMatrix.GetVal(C1,E1:E2,F1:G1,TRUE),1,1)'
-        $ws.Range('C3').Formula = '=INDEX(nxMatrix.GetVal(C1,E1:E2,F1:G1,TRUE),2,2)'
+        # One export creates a handle (an SR3 future, H27 at 96.00, no
+        # convexity), others consume it, and the answers are exact: the
+        # reference quarter runs IMM to IMM, 2027-03-17 to 2027-06-16, which
+        # Excel holds as the serials 46463 and 46554. These functions are in
+        # every build profile.
+        $ws.Range('C1').Formula = '=nxData.Sr3Future("H27",96,0,"probe")'
+        $ws.Range('C2').Formula = '=nxData.FutureStart(C1)'
+        $ws.Range('C3').Formula = '=nxData.FutureEnd(C1)'
         # An error must arrive as the library's own message, not as #VALUE!.
-        $ws.Range('C4').Formula = '=nxMatrix.GetVal("nonsense",E1:E2,F1:G1,TRUE)'
+        $ws.Range('C4').Formula = '=nxData.FutureForward("nonsense")'
         # Mixed-type rectangle: the one function returning nx::Value's Grid.
         $ws.Range('C5').Formula = '=INDEX(NitroX_VersionInfo(),1,1)'
 
-        # Handles must not pile up. C6 makes a matrix and consumes it inside one
+        # Handles must not pile up. C6 makes a future and consumes it inside one
         # formula -- the shape the calculation-ended sweep exists for; C1 is
-        # replaced on every recalculation. Before 2026-12-05 every full
-        # recalculation added two objects here and nothing removed them.
-        $ws.Range('C6').Formula = '=INDEX(nxMatrix.GetVal(nxMatrix.Init("m",E1:E2,"l","l","l",F1:G1,"l","l","l",F2:G3),E1:E2,F1:G1,TRUE),2,2)'
+        # replaced on every recalculation.
+        $ws.Range('C6').Formula = '=nxData.FutureEnd(nxData.Sr3Future("H27",96,0,"m"))'
 
         $excel.Calculate()
         $handlesBefore = $excel.Evaluate('NITROX.HANDLECOUNT()')
@@ -172,9 +166,9 @@ $expected = [ordered]@{
     'A4' = $regNames[-1]
     'A5' = '#N/A'              # index == count, out of range
     'A6' = '#N/A'              # negative index
-    'C2' = '100'               # grid corner (1, 10), exactly
-    'C3' = '400'               # grid corner (2, 20), exactly
-    'C6' = '400'               # made and consumed inside one formula
+    'C2' = '46463'             # 2027-03-17, H27's start, exactly
+    'C3' = '46554'             # 2027-06-16, H27's end, exactly
+    'C6' = '46554'             # made and consumed inside one formula
     'handles' = '1 -> 1'       # only C1's object is live, before and after
 }
 
@@ -195,20 +189,20 @@ if ($ping -like 'NitroX xll backend alive*') {
 # A rejected handle must surface the library's own message, which names what it
 # expected. #VALUE! here would mean the error path throws the message away.
 $err = [string]$results['C4']
-if ($err -like '*NxMatrixPtr*') {
-    Write-Host ("{0,-4} {1,-22} ok" -f 'C4', 'Error : ...NxMatrixPtr')
+if ($err -like '*NxSr3FuturePtr*') {
+    Write-Host ("{0,-4} {1,-22} ok" -f 'C4', 'Error : ...NxSr3FuturePtr')
 } else {
-    Write-Host ("{0,-4} {1,-22} FAIL (expected a message naming NxMatrixPtr)" -f 'C4', $err) -ForegroundColor Red
+    Write-Host ("{0,-4} {1,-22} FAIL (expected a message naming NxSr3FuturePtr)" -f 'C4', $err) -ForegroundColor Red
     $failed++
 }
 
 # A handle, registered by the backend. Checked for shape: each recalculation
 # makes a new one, so the number depends on how often Excel evaluated C1.
 $h = [string]$results['C1']
-if ($h -match '^NxMatrixPtr:\d+$') {
+if ($h -match '^NxSr3FuturePtr:\d+$') {
     Write-Host ("{0,-4} {1,-22} ok" -f 'C1', $h)
 } else {
-    Write-Host ("{0,-4} {1,-22} FAIL (expected an NxMatrixPtr handle)" -f 'C1', $h) -ForegroundColor Red
+    Write-Host ("{0,-4} {1,-22} FAIL (expected an NxSr3FuturePtr handle)" -f 'C1', $h) -ForegroundColor Red
     $failed++
 }
 
