@@ -1,0 +1,6259 @@
+[
+  {
+    "name": "NitroX_VersionInfo",
+    "symbol": "NitroX_VersionInfo",
+    "category": "NitroxParams",
+    "types4": "R",
+    "types12": "U",
+    "thread_safe": false,
+    "hide_in_wizard": false,
+    "macro": false,
+    "creates_handles": [],
+    "args": []
+  },
+  {
+    "name": "nxData.IborIndex",
+    "symbol": "nxData_IborIndex",
+    "category": "NitroxCurves",
+    "types4": "RCJCBPPPPPPPPPP#",
+    "types12": "UC%JC%BQQQQQQQQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIborDataPtr"
+    ],
+    "args": [
+      {
+        "name": "IndexParamId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxIndexParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FixingMat",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "SwapsFixFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "M",
+          "Q",
+          "S",
+          "A",
+          "Z"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "LastFixing",
+        "type": "Double",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FraTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFraTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FraQuotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFraTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SwapTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfSwapTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SwapQuotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfSwapTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SpreadTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfSpreadTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SpreadQuotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfSpreadTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SpreadIndexId",
+        "type": "Handle",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": "NxIborDataPtr",
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "const nx::NxHandle<NxIborData>*",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "IborPastFixings",
+        "type": "Handle",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": "NxIborPastFixingsPtr",
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const nx::NxHandle<NxIborPastFixings>*",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RejectZeroRates",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "true",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.IborPastFixings",
+    "symbol": "nxData_IborPastFixings",
+    "category": "NitroxCurves",
+    "types4": "RCPCPP#",
+    "types12": "UC%QC%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIborPastFixingsPtr"
+    ],
+    "args": [
+      {
+        "name": "IndexName",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "IborXmPastFixingsVect",
+        "type": "Handle",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": "NxIborXmPastFixingsPtr",
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<NxIborXmPastFixings>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "HolidayCurrencies",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollRule",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"m\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.IborXmPastFixings",
+    "symbol": "nxData_IborXmPastFixings",
+    "category": "NitroxCurves",
+    "types4": "RCPPP#",
+    "types12": "UC%QQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIborXmPastFixingsPtr"
+    ],
+    "args": [
+      {
+        "name": "FixingMat",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "1D",
+          "1W",
+          "2W",
+          "3W",
+          "1M",
+          "2M",
+          "3M",
+          "4M",
+          "5M",
+          "6M",
+          "7M",
+          "8M",
+          "9M",
+          "10M",
+          "11M",
+          "12M"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "FixingDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFixingDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FixingRates",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFixingDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.InflationIndex",
+    "symbol": "nxData_InflationIndex",
+    "category": "NitroxCurves",
+    "types4": "RCJCPPPPPP#",
+    "types12": "UC%JC%QQQQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxInflationDataPtr"
+    ],
+    "args": [
+      {
+        "name": "IndexParamId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxIndexParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Lag",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "SwapsFixFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "InterpIndex",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "true",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "SwapTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfSwapTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SwapQuotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfSwapTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "PublishedDates",
+        "type": "Int",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "RejectNullArray",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfPublishedDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "PublishedValues",
+        "type": "Double",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "RejectNullArray",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfPublishedDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.OisIndex",
+    "symbol": "nxData_OisIndex",
+    "category": "NitroxCurves",
+    "types4": "RCBPPPPPPPPPPPPPPPP#",
+    "types12": "UC%BQQQQQQQQQQQQQQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxOisDataPtr"
+    ],
+    "args": [
+      {
+        "name": "IndexParamId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxIndexParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Overnight",
+        "type": "Double",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Tenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Quotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DiracDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfDiracDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DiracRates",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfDiracDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DiracBasis",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::optional<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "StepDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FixingDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFixingDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FixingRates",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFixingDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FraTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFraTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FraQuotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFraTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "CustomStartDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfCustomStartDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "CustomEndDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfCustomStartDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "CustomQuotes",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfCustomStartDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RejectZeroRates",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "true",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Futures",
+        "type": "Handle",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": "NxSr3FuturePtr",
+        "flags": [
+          "CellBlankToDefault",
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<NxSr3Future>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "nxData.Sr3Future",
+    "symbol": "nxData_Sr3Future",
+    "category": "NitroxCurves",
+    "types4": "RCPPP#",
+    "types12": "UC%QQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSr3FuturePtr"
+    ],
+    "args": [
+      {
+        "name": "Code",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Price",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ConvexityBp",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.FutureStart",
+    "symbol": "nxData_FutureStart",
+    "category": "NitroxCurves",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Sr3FutureId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSr3FuturePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSr3Future>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.FutureEnd",
+    "symbol": "nxData_FutureEnd",
+    "category": "NitroxCurves",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Sr3FutureId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSr3FuturePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSr3Future>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxData.FutureForward",
+    "symbol": "nxData_FutureForward",
+    "category": "NitroxCurves",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Sr3FutureId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSr3FuturePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSr3Future>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxDate.AddBizzDays",
+    "symbol": "nxDate_AddBizzDays",
+    "category": "NitroxDates",
+    "types4": "RJC",
+    "types12": "UJC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Dt",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Rule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxDate.Coverage",
+    "symbol": "nxDate_Coverage",
+    "category": "NitroxDates",
+    "types4": "RJJC",
+    "types12": "UJJC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Date1",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Date2",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Basis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxDate.IsHoliday",
+    "symbol": "nxDate_IsHoliday",
+    "category": "NitroxDates",
+    "types4": "RJC",
+    "types12": "UJC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "date",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ccy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxDate.TenorMatDate",
+    "symbol": "nxDate_TenorMatDate",
+    "category": "NitroxDates",
+    "types4": "RJCPPP",
+    "types12": "UJC%QQQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Start",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Tenor",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ValueDateRule",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollHolidays",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollRule",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "f",
+          "m",
+          "p"
+        ],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxDate.Today",
+    "symbol": "nxDate_Today",
+    "category": "NitroxDates",
+    "types4": "R",
+    "types12": "U",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": []
+  },
+  {
+    "name": "nxParam.CreateCcy",
+    "symbol": "nxParam_CreateCcy",
+    "category": "NitroxParams",
+    "types4": "RCPCP#",
+    "types12": "UC%QC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxCcyCurvesParamPtr"
+    ],
+    "args": [
+      {
+        "name": "CcyCode",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexParamIds",
+        "type": "Handle",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": "NxIndexParamPtr",
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<NxIndexParam>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DefaultSwapIndex",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxParam.CreateIndex",
+    "symbol": "nxParam_CreateIndex",
+    "category": "NitroxParams",
+    "types4": "RCCCCCCJCCCCCCPP#",
+    "types12": "UC%C%C%C%C%C%JC%C%C%C%C%C%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIndexParamPtr"
+    ],
+    "args": [
+      {
+        "name": "IndexCcy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "IndexName",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "HolidayCurrencies",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ValueDateRule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollRule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "m",
+          "f",
+          "p"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "FloatBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ShortLimit",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ShortBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ShortFixFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ShortFloatFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LongBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LongFixFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LongFloatFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FloatFreqShortLimit",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxParam.CreateIrOption",
+    "symbol": "nxParam_CreateIrOption",
+    "category": "NitroxParams",
+    "types4": "RCCCCP#",
+    "types12": "UC%C%C%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIrOptionParamPtr"
+    ],
+    "args": [
+      {
+        "name": "UnderFixCcy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "UnderIndexId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxIndexParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Settlement",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "C",
+          "S"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "PremiumPayment",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "S",
+          "F"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxParam.CreateMarket",
+    "symbol": "nxParam_CreateMarket",
+    "category": "NitroxParams",
+    "types4": "RCPPPP#",
+    "types12": "UC%QQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxMarketParamPtr"
+    ],
+    "args": [
+      {
+        "name": "MarketName",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Today",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxCcyCurvesParamIds",
+        "type": "Handle",
+        "optional": true,
+        "rank": 1,
+        "default": "0",
+        "handle": "NxCcyCurvesParamPtr",
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<NxCcyCurvesParam>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "NxIrOptionParamIds",
+        "type": "Handle",
+        "optional": true,
+        "rank": 1,
+        "default": "0",
+        "handle": "NxIrOptionParamPtr",
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll",
+          "Optional"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<NxIrOptionParam>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxPortfolio.CalcCcyRisk",
+    "symbol": "nxPortfolio_CalcCcyRisk",
+    "category": "NitroxPortfolios",
+    "types4": "RCCCPPPC",
+    "types12": "UC%C%C%QQQC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxPortfolioId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxPortfolioPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxPortfolio>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FraRiskTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SwapRiskTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "CustomDateTenors",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil",
+          "TruncateOnZero"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "InterpMethod",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "l",
+          "t",
+          "s",
+          "f",
+          "m"
+        ],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxPortfolio.CalcPv",
+    "symbol": "nxPortfolio_CalcPv",
+    "category": "NitroxPortfolios",
+    "types4": "RCPJ#",
+    "types12": "UC%QJ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxWalletPtr"
+    ],
+    "args": [
+      {
+        "name": "NxPortfolioId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxPortfolioPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxPortfolio>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Pricer",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxPortfolio_CalcPv_Pricer&",
+        "choices": [
+          "NxIndexGlobId"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PvDate",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxPortfolio.CalcShapeRisk",
+    "symbol": "nxPortfolio_CalcShapeRisk",
+    "category": "NitroxPortfolios",
+    "types4": "RCCCPPCP#",
+    "types12": "UC%C%C%QQC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxRiskResultPtr"
+    ],
+    "args": [
+      {
+        "name": "NxPortfolioId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxPortfolioPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxPortfolio>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FraRiskTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "SwapRiskTenors",
+        "type": "String",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "InterpMethod",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "l",
+          "t",
+          "s",
+          "f",
+          "m"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "IndexName",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxPortfolio.CreateCounterparty",
+    "symbol": "nxPortfolio_CreateCounterparty",
+    "category": "NitroxPortfolios",
+    "types4": "RCP#",
+    "types12": "UC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxCounterpartyPtr"
+    ],
+    "args": [
+      {
+        "name": "Name",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxPortfolio.CreatePortfolio",
+    "symbol": "nxPortfolio_CreatePortfolio",
+    "category": "NitroxPortfolios",
+    "types4": "RCPP#",
+    "types12": "UC%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxPortfolioPtr"
+    ],
+    "args": [
+      {
+        "name": "Name",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Trades",
+        "type": "Handle",
+        "optional": false,
+        "rank": 1,
+        "default": "0",
+        "handle": "NxTradePtr",
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<NxTrade>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxPortfolio.CreateTrade",
+    "symbol": "nxPortfolio_CreateTrade",
+    "category": "NitroxPortfolios",
+    "types4": "RCPP#",
+    "types12": "UC%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxTradePtr"
+    ],
+    "args": [
+      {
+        "name": "Counterparty",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxCounterpartyPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxCounterparty>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Instrument",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxPortfolio_CreateTrade_Instrument&",
+        "choices": [
+          "Swap"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxRiskResult.dv01",
+    "symbol": "nxRiskResult_dv01",
+    "category": "NitroxPortfolios",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxRiskResultId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxRiskResultPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxRiskResult>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxRiskResult.dv01matrix",
+    "symbol": "nxRiskResult_dv01matrix",
+    "category": "NitroxPortfolios",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxRiskResultId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxRiskResultPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxRiskResult>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxRiskResult.hedge",
+    "symbol": "nxRiskResult_hedge",
+    "category": "NitroxPortfolios",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxRiskResultId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxRiskResultPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxRiskResult>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxRiskResult.Tenors",
+    "symbol": "nxRiskResult_Tenors",
+    "category": "NitroxPortfolios",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxRiskResultId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxRiskResultPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxRiskResult>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildCcyIndexes",
+    "symbol": "nxStrip_BuildCcyIndexes",
+    "category": "NitroxCurves",
+    "types4": "RPPP#",
+    "types12": "UQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxCcyIndexesPtr"
+    ],
+    "args": [
+      {
+        "name": "NxDiscountLocId",
+        "type": "Handle",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": "NxDiscountLocPtr",
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const nx::NxHandle<DiscountLoc>*",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexLocIds",
+        "type": "Handle",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": "NxIndexLocPtr",
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<IndexLoc>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildCcyIndexesWithAlternativeDiscount",
+    "symbol": "nxStrip_BuildCcyIndexesWithAlternativeDiscount",
+    "category": "NitroxCurves",
+    "types4": "RCCP#",
+    "types12": "UC%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxCcyIndexesPtr"
+    ],
+    "args": [
+      {
+        "name": "NxCcyIndexesId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxCcyIndexesPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<CcyIndexes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxDiscountLocId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxDiscountLocPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<DiscountLoc>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildCcyIndexesWithAlternativeShape",
+    "symbol": "nxStrip_BuildCcyIndexesWithAlternativeShape",
+    "category": "NitroxCurves",
+    "types4": "RCCCP#",
+    "types12": "UC%C%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxCcyIndexesPtr"
+    ],
+    "args": [
+      {
+        "name": "NxCcyIndexesId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxCcyIndexesPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<CcyIndexes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxOldShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxNewShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildGlobalIndex",
+    "symbol": "nxStrip_BuildGlobalIndex",
+    "category": "NitroxCurves",
+    "types4": "RPP#",
+    "types12": "UQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIndexGlobPtr"
+    ],
+    "args": [
+      {
+        "name": "NxCcyIndexesIds",
+        "type": "Handle",
+        "optional": false,
+        "rank": 1,
+        "default": "0",
+        "handle": "NxCcyIndexesPtr",
+        "flags": [
+          "CellBlankToDefault",
+          "CellEmptyToDefault",
+          "CellZeroToDefault",
+          "FillAll"
+        ],
+        "cxx": "const std::vector<nx::NxHandle<CcyIndexes>>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildGlobalIndexWithAlternativeShape",
+    "symbol": "nxStrip_BuildGlobalIndexWithAlternativeShape",
+    "category": "NitroxCurves",
+    "types4": "RCCCP#",
+    "types12": "UC%C%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIndexGlobPtr"
+    ],
+    "args": [
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxOldShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxNewShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildIborIndex",
+    "symbol": "nxStrip_BuildIborIndex",
+    "category": "NitroxCurves",
+    "types4": "RCCCP#",
+    "types12": "UC%C%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIndexLocPtr"
+    ],
+    "args": [
+      {
+        "name": "NxDiscountLocId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxDiscountLocPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<DiscountLoc>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIborDataId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIborDataPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxIborData>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildIborShape",
+    "symbol": "nxStrip_BuildIborShape",
+    "category": "NitroxCurves",
+    "types4": "RCPPPPPPPP#",
+    "types12": "UC%QQQQQQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxShapePtr"
+    ],
+    "args": [
+      {
+        "name": "IborDataId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIborDataPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxIborData>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "StartDate",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "CashTenors",
+        "type": "String",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfCashTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "CashQuotes",
+        "type": "Double",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfCashTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DiracDates",
+        "type": "Int",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<long>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfDiracDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DiracRates",
+        "type": "Double",
+        "optional": true,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "Optional",
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfDiracDates",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "DiracBasis",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "InterpMethod",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"m\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "l",
+          "t",
+          "s",
+          "f",
+          "m"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildInflationIndex",
+    "symbol": "nxStrip_BuildInflationIndex",
+    "category": "NitroxCurves",
+    "types4": "RCCPP#",
+    "types12": "UC%C%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIndexLocPtr"
+    ],
+    "args": [
+      {
+        "name": "NxDiscountLocId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxDiscountLocPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<DiscountLoc>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxInflationDataId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxInflationDataPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxInflationData>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "SeasonalityCoefs",
+        "type": "Double",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": null,
+            "fixed": 12
+          }
+        ]
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildLocalDiscount",
+    "symbol": "nxStrip_BuildLocalDiscount",
+    "category": "NitroxCurves",
+    "types4": "RCPPCCP#",
+    "types12": "UC%QQC%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxDiscountLocPtr"
+    ],
+    "args": [
+      {
+        "name": "NxShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FundTenors",
+        "type": "String",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFundTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FundMargins",
+        "type": "Double",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFundTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "MarginFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "M",
+          "Q",
+          "S",
+          "A"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "MarginBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildOisIndex",
+    "symbol": "nxStrip_BuildOisIndex",
+    "category": "NitroxCurves",
+    "types4": "RCCCP#",
+    "types12": "UC%C%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxIndexLocPtr"
+    ],
+    "args": [
+      {
+        "name": "NxDiscountLocId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxDiscountLocPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<DiscountLoc>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxOisDataId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxOisDataPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxOisData>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildOisShape",
+    "symbol": "nxStrip_BuildOisShape",
+    "category": "NitroxCurves",
+    "types4": "RCPPPP#",
+    "types12": "UC%QQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxShapePtr"
+    ],
+    "args": [
+      {
+        "name": "OisDataId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxOisDataPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxOisData>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "StartDate",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LtIborDataId",
+        "type": "Handle",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": "NxIborDataPtr",
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "const nx::NxHandle<NxIborData>*",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "InterpMethod",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"m\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "l",
+          "t",
+          "s",
+          "f",
+          "m"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.BuildXccyDiscount",
+    "symbol": "nxStrip_BuildXccyDiscount",
+    "category": "NitroxCurves",
+    "types4": "RCCPPCCCPPCCCCCP#",
+    "types12": "UC%C%QQC%C%C%QQC%C%C%C%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxDiscountLocPtr"
+    ],
+    "args": [
+      {
+        "name": "NxShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "XccyIndexShapeId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxShapePtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxShape>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "XccyTenors",
+        "type": "String",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfXccyTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "XccyMargins",
+        "type": "Double",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfXccyTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "XccyFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "M",
+          "Q",
+          "S",
+          "A"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "XccyBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FundXccyIndexId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexLocPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexLoc>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FundXccyTenors",
+        "type": "String",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<std::string>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFundXccyTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FundXccyMargins",
+        "type": "Double",
+        "optional": false,
+        "rank": 1,
+        "default": null,
+        "handle": null,
+        "flags": [
+          "TruncateOnBlank",
+          "TruncateOnNil"
+        ],
+        "cxx": "const std::vector<double>&",
+        "choices": [],
+        "values": [],
+        "bounds": [
+          {
+            "index": 0,
+            "named": "sizeOfFundXccyTenors",
+            "fixed": null
+          }
+        ]
+      },
+      {
+        "name": "FundXccyFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "M",
+          "Q",
+          "S",
+          "A"
+        ],
+        "bounds": []
+      },
+      {
+        "name": "FundXccyBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "BizzDaysRule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollHolidays",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollRule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.DiscountFactor",
+    "symbol": "nxStrip_DiscountFactor",
+    "category": "NitroxCurves",
+    "types4": "RPPJP",
+    "types12": "UQQJQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "CurveId",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxStrip_DiscountFactor_CurveId&",
+        "choices": [
+          "NxDiscountLocId",
+          "NxIndexGlobId"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "StartDate",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "EndDate",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Ccy",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxStrip.GetPastFixing",
+    "symbol": "nxStrip_GetPastFixing",
+    "category": "NitroxCurves",
+    "types4": "RCCCJ",
+    "types12": "UC%C%C%J",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Ccy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "IndexName",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FixingDate",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.Basis",
+    "symbol": "nxSwap_Basis",
+    "category": "NitroxSwaps",
+    "types4": "RCP#",
+    "types12": "UC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.CalcCancellation",
+    "symbol": "nxSwap_CalcCancellation",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCCJ#",
+    "types12": "UC%C%J#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapCancelResPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "CancelDate",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.CalcFixRate",
+    "symbol": "nxSwap_CalcFixRate",
+    "category": "NitroxSwaps",
+    "types4": "RCCP#",
+    "types12": "UC%C%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.CalcPV01",
+    "symbol": "nxSwap_CalcPV01",
+    "category": "NitroxSwaps",
+    "types4": "RCCPP#",
+    "types12": "UC%C%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "SensiType",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"S\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "S",
+          "F"
+        ],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.CalcSensi",
+    "symbol": "nxSwap_CalcSensi",
+    "category": "NitroxSwaps",
+    "types4": "RCCPP#",
+    "types12": "UC%C%QQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "NxIndexGlobId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxIndexGlobPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<IndexGlob>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "SensiType",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"S\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [
+          "S",
+          "F"
+        ],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.CrossCcyInit",
+    "symbol": "nxSwap_CrossCcyInit",
+    "category": "NitroxSwaps",
+    "types4": "RCPPCPPCCCPPCCCCPPPP#",
+    "types12": "UC%QQC%QQC%C%C%QQC%C%C%C%QQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "MarketParamId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxMarketParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxMarketParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Start",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxSwap_CrossCcyInit_Start&",
+        "choices": [
+          "StartDate",
+          "StartCode"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Mat",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxSwap_CrossCcyInit_Mat&",
+        "choices": [
+          "MatDate",
+          "MatCode"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecCcy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecIndex",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecRate",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayCcy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayIndex",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayRate",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "BizzDaysRule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollHolidays",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollRule",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"M\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecNotional",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "1.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayNotional",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "1.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.SwapInit",
+    "symbol": "nxSwap_SwapInit",
+    "category": "NitroxSwaps",
+    "types4": "RCCPPPPCCPPCCCCPPP#",
+    "types12": "UC%C%QQQQC%C%QQC%C%C%C%QQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "MarketParamId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxMarketParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxMarketParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Ccy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Start",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxSwap_SwapInit_Start&",
+        "choices": [
+          "StartDate",
+          "StartCode"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Mat",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxSwap_SwapInit_Mat&",
+        "choices": [
+          "MatDate",
+          "MatCode"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecIndex",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecRate",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RecBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayIndex",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayRate",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayFreq",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "PayBasis",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "BizzDaysRule",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollHolidays",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "RollRule",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"M\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Notional",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "1.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.EndDate",
+    "symbol": "nxSwap_EndDate",
+    "category": "NitroxSwaps",
+    "types4": "RCP#",
+    "types12": "UC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.Frequency",
+    "symbol": "nxSwap_Frequency",
+    "category": "NitroxSwaps",
+    "types4": "RCP#",
+    "types12": "UC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.IndexName",
+    "symbol": "nxSwap_IndexName",
+    "category": "NitroxSwaps",
+    "types4": "RCP#",
+    "types12": "UC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.StartDate",
+    "symbol": "nxSwap_StartDate",
+    "category": "NitroxSwaps",
+    "types4": "RCP#",
+    "types12": "UC%Q#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "NxSwapId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwap>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwap.VanillaInit",
+    "symbol": "nxSwap_VanillaInit",
+    "category": "NitroxSwaps",
+    "types4": "RCCPPPPPPPPPPP#",
+    "types12": "UC%C%QQQQQQQQQQQ#",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [
+      "NxSwapPtr"
+    ],
+    "args": [
+      {
+        "name": "MarketParamId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxMarketParamPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxMarketParam>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Ccy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Start",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxSwap_VanillaInit_Start&",
+        "choices": [
+          "StartDate",
+          "StartCode"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Mat",
+        "type": "Group",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const nxSwap_VanillaInit_Mat&",
+        "choices": [
+          "MatDate",
+          "MatCode"
+        ],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FloatIndex",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FixFreq",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FixBasis",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FloatFreq",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FloatBasis",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "BizzDaysRule",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"N\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Info",
+        "type": "String",
+        "optional": true,
+        "rank": 0,
+        "default": "\"\"",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "FixRate",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.0",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Notional",
+        "type": "Double",
+        "optional": true,
+        "rank": 0,
+        "default": "0.000000000001",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "double",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.CancelDate",
+    "symbol": "nxSwapCancelRes_CancelDate",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.Currencies",
+    "symbol": "nxSwapCancelRes_Currencies",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegCancelValue",
+    "symbol": "nxSwapCancelRes_LegCancelValue",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJ",
+    "types12": "UC%J",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegCoef",
+    "symbol": "nxSwapCancelRes_LegCoef",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJ",
+    "types12": "UC%J",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegCoverages",
+    "symbol": "nxSwapCancelRes_LegCoverages",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegDiscountedExpectedCashFlows",
+    "symbol": "nxSwapCancelRes_LegDiscountedExpectedCashFlows",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegDiscountFactors",
+    "symbol": "nxSwapCancelRes_LegDiscountFactors",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegExpectedInterestPayments",
+    "symbol": "nxSwapCancelRes_LegExpectedInterestPayments",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegExpectedPrincipalPayments",
+    "symbol": "nxSwapCancelRes_LegExpectedPrincipalPayments",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegFixRates",
+    "symbol": "nxSwapCancelRes_LegFixRates",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegFloatRates",
+    "symbol": "nxSwapCancelRes_LegFloatRates",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegFlowDates",
+    "symbol": "nxSwapCancelRes_LegFlowDates",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegNbFlows",
+    "symbol": "nxSwapCancelRes_LegNbFlows",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJ",
+    "types12": "UC%J",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.LegNotionals",
+    "symbol": "nxSwapCancelRes_LegNotionals",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCJP",
+    "types12": "UC%JQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "LegIndex",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.NumberOfLegs",
+    "symbol": "nxSwapCancelRes_NumberOfLegs",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxSwapCancelRes.Values",
+    "symbol": "nxSwapCancelRes_Values",
+    "category": "NitroxSwapsCancellation",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "SwapCancelRes",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxSwapCancelResPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxSwapCancelRes>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxTools.CheckLicenceCcy",
+    "symbol": "nxTools_CheckLicenceCcy",
+    "category": "NitroxParams",
+    "types4": "RCC",
+    "types12": "UC%C%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "LicenceId",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Ccy",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxTools.FlushHandlesMemoryFunction",
+    "symbol": "nxTools_FlushHandlesMemoryFunction",
+    "category": "NitroX",
+    "types4": "RC",
+    "types12": "UC%",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Trigger",
+        "type": "String",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "const std::string&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxTools.FlushHandlesMemoryMacro",
+    "symbol": "nxTools_FlushHandlesMemoryMacro",
+    "category": "NitroX",
+    "types4": "R",
+    "types12": "U",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": true,
+    "creates_handles": [],
+    "args": []
+  },
+  {
+    "name": "nxTools.GetFutureCode",
+    "symbol": "nxTools_GetFutureCode",
+    "category": "NitroX",
+    "types4": "RJP",
+    "types12": "UJQ",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "Today",
+        "type": "Int",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": null,
+        "flags": [],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "Order",
+        "type": "Int",
+        "optional": true,
+        "rank": 0,
+        "default": "1",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "long",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxWallet.Amounts",
+    "symbol": "nxWallet_Amounts",
+    "category": "NitroxPortfolios",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxWalletId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxWalletPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxWallet>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  },
+  {
+    "name": "nxWallet.Currencies",
+    "symbol": "nxWallet_Currencies",
+    "category": "NitroxPortfolios",
+    "types4": "RCP",
+    "types12": "UC%Q",
+    "thread_safe": false,
+    "hide_in_wizard": true,
+    "macro": false,
+    "creates_handles": [],
+    "args": [
+      {
+        "name": "NxWalletId",
+        "type": "Handle",
+        "optional": false,
+        "rank": 0,
+        "default": null,
+        "handle": "NxWalletPtr",
+        "flags": [],
+        "cxx": "const nx::NxHandle<NxWallet>&",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      },
+      {
+        "name": "ResFormat",
+        "type": "Boolean",
+        "optional": true,
+        "rank": 0,
+        "default": "false",
+        "handle": null,
+        "flags": [
+          "BlankToDefault",
+          "NonNumericToDefault",
+          "Optional",
+          "ZeroToDefault"
+        ],
+        "cxx": "bool",
+        "choices": [],
+        "values": [],
+        "bounds": []
+      }
+    ]
+  }
+]
